@@ -1,0 +1,7 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "firebase_studio_marker_backend"
+
+[project]
+name = "firebase-studio-autoload-marker"
+version = "0.0.1"
