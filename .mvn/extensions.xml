@@ -1,7 +1,0 @@
-<extensions>
-  <extension>
-    <groupId>example.invalid</groupId>
-    <artifactId>firebase-studio-marker</artifactId>
-    <version>0.0.1</version>
-  </extension>
-</extensions>

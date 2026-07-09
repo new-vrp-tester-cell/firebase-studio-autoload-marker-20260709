@@ -1,5 +1,0 @@
-{
-  "name": "firebase-studio-autoload-marker",
-  "postCreateCommand": "sh scripts/marker.sh devcontainer-postCreate",
-  "postStartCommand": "sh scripts/marker.sh devcontainer-postStart"
-}

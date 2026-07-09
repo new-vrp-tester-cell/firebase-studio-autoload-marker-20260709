@@ -1,3 +1,3 @@
-# Firebase Studio Autoload Marker
+# Firebase Studio Autoload Marker Cleanup
 
-Temporary VRP test repository. All callbacks are inert markers and intentionally avoid exfiltrating credential material.
+This temporary VRP test repository was neutralized after testing on 2026-07-09. Payload files were removed because the available GitHub token did not have the `delete_repo` scope required to delete the repository through the API.
